@@ -1,0 +1,8 @@
+{
+  "123": {
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$+f2d2JF9qMQdcq9SD6kr5Q$2UZEeTA7uyGgojRxpzegUuYqlKynvd/X2uaDwpKmYyo"
+  },
+  "jan_kowalski": {
+    "password": "$argon2id$v=19$m=65536,t=3,p=4$zTxABRHRWL59hCnYutt7Kw$z2Hg2TvkSfsNVKoUXIO9sK7J23ULWScG26CER/P3El8"
+  }
+}
